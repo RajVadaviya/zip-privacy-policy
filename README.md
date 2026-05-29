@@ -78,7 +78,7 @@ In accordance with Google Play's User Data policy, we provide you with full cont
 You can request the deletion of your account and all associated gameplay history (including leaderboard entries and puzzle progress) by doing one of the following:
 
 1. **In-App Option:** Navigate to the Settings menu in Zip Game and select **"Delete Account"**. This action is immediate and permanent.
-2. **Email Request:** Send an email to **[YOUR_CONTACT_EMAIL]** with the subject line *"Zip Game - Data Deletion Request"*. Please include your signed-in email or user ID.
+2. **Email Request:** Send an email to **rajvadaviya1@gmail.com** with the subject line *"Zip Game - Data Deletion Request"*. Please include your signed-in email or user ID.
 
 Upon receiving an email request, we will verify your identity and delete all your information (Firebase Auth profile, Cloud Firestore records, and Leaderboard entries) within 7 business days.
 
@@ -99,7 +99,7 @@ This data remains on your device and is not transmitted to our servers unless it
 
 Our application is not directed at children under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.
 
-If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us at **[YOUR_CONTACT_EMAIL]** so that we can perform the necessary deletion actions.
+If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us at **rajvadaviya1@gmail.com** so that we can perform the necessary deletion actions.
 
 ---
 
