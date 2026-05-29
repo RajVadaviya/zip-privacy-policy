@@ -121,5 +121,5 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 If you have any questions or suggestions about this Privacy Policy, please do not hesitate to contact us:
 
-* **Developer Name:** [YOUR_DEVELOPER_NAME]
-* **Email Support:** [YOUR_CONTACT_EMAIL]
+* **Developer Name:** Raju's Studio
+* **Email Support:** rajvadaviya1@gmail.com
